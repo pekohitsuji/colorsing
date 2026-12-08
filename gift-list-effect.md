@@ -1,10 +1,10 @@
 <!-- -*- coding: utf-8-unix; mode: markdown; -*- -->
 ## ColorSing ギフト一覧 
 
-生成: 2026年 9月27日
+生成: 2026年12月 9日
 
 70コイン以上
-125種類
+132種類
 名称未設定: 0件
 
 | 画像 | コイン | 名称 |
@@ -32,7 +32,8 @@
 | <img height="30px" src="img/gift/00177-001.png"> |    177 | 蒼のスポットライト |
 | <img height="30px" src="img/gift/00180-001.png"> |    180 | シュガーエナジー |
 | <img height="30px" src="img/gift/00188-001.png"> |    188 | 秋色もみじ |
-| <img height="30px" src="img/gift/00200-001.png"> |    200 | バーン |
+| <img height="30px" src="img/gift/00200-001.png"> |    200 | 音符のダンス |
+| <img height="30px" src="img/gift/00200-002.png"> |    200 | バーン |
 | <img height="30px" src="img/gift/00202-001.png"> |    202 | サイバーエクリプス |
 | <img height="30px" src="img/gift/00210-001.png"> |    210 | 蒼花ふわり |
 | <img height="30px" src="img/gift/00210-002.png"> |    210 | 粉雪 |
@@ -52,6 +53,7 @@
 | <img height="30px" src="img/gift/00288-003.png"> |    288 | ヒカリの雨 |
 | <img height="30px" src="img/gift/00288-004.png"> |    288 | ブレードウィンド |
 | <img height="30px" src="img/gift/00289-001.png"> |    289 | フルーツパーティー |
+| <img height="30px" src="img/gift/00290-001.png"> |    290 | 星空の森 |
 | <img height="30px" src="img/gift/00300-001.png"> |    300 | ギラギラ |
 | <img height="30px" src="img/gift/00300-002.png"> |    300 | サンダーボルト |
 | <img height="30px" src="img/gift/00321-001.png"> |    321 | ポップンスパーク |
@@ -73,7 +75,8 @@
 | <img height="30px" src="img/gift/00485-001.png"> |    485 | 月あかり |
 | <img height="30px" src="img/gift/00490-001.png"> |    490 | 金色ハーモニー |
 | <img height="30px" src="img/gift/00499-001.png"> |    499 | 花束を君に |
-| <img height="30px" src="img/gift/00500-001.png"> |    500 | ひまわりの祝祭 |
+| <img height="30px" src="img/gift/00500-001.png"> |    500 | ひだまりこがね道 |
+| <img height="30px" src="img/gift/00500-002.png"> |    500 | ひまわりの祝祭 |
 | <img height="30px" src="img/gift/00512-001.png"> |    512 | シンセウェーブ |
 | <img height="30px" src="img/gift/00530-001.png"> |    530 | 三日月と星 |
 | <img height="30px" src="img/gift/00543-001.png"> |    543 | NEON TUBE |
@@ -108,11 +111,15 @@
 | <img height="30px" src="img/gift/01234-002.png"> |  1,234 | 水鏡に蛍 |
 | <img height="30px" src="img/gift/01488-001.png"> |  1,488 | 水流湖面 |
 | <img height="30px" src="img/gift/01555-001.png"> |  1,555 | ミラボ★ナイトフィーバー |
+| <img height="30px" src="img/gift/01600-001.png"> |  1,600 | 瑠璃色の桃源郷 |
 | <img height="30px" src="img/gift/01666-001.png"> |  1,666 | スーパーノヴァ |
 | <img height="30px" src="img/gift/01888-001.png"> |  1,888 | シューティングスター |
+| <img height="30px" src="img/gift/01890-001.png"> |  1,890 | 絢爛なるブーケ |
 | <img height="30px" src="img/gift/02000-001.png"> |  2,000 | シンフォニーオブルミナリア |
 | <img height="30px" src="img/gift/02026-001.png"> |  2,026 | 雅な宴 |
 | <img height="30px" src="img/gift/02121-001.png"> |  2,121 | 百花繚乱咲き乱れ |
+| <img height="30px" src="img/gift/02200-001.png"> |  2,200 | シューティングスターネオ 青 |
+| <img height="30px" src="img/gift/02200-002.png"> |  2,200 | シューティングスターネオ 金 |
 | <img height="30px" src="img/gift/02222-001.png"> |  2,222 | 氷雪花火 |
 | <img height="30px" src="img/gift/02222-002.png"> |  2,222 | プリズムノヴァブレイク |
 | <img height="30px" src="img/gift/02425-001.png"> |  2,425 | 聖夜のスノードリーム |
